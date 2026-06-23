@@ -1,0 +1,10 @@
+{
+  "name": "urirun-connector-uuid",
+  "version": "0.1.0",
+  "description": "UUID connector for ifuri and urirun (JavaScript)",
+  "bin": { "urirun-connector-uuid": "cli.js" },
+  "scripts": { "test": "node cli.test.js" },
+  "license": "Apache-2.0",
+  "author": "if-uri",
+  "homepage": "https://connect.ifuri.com/connectors/uuid"
+}

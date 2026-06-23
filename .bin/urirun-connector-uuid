@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node "/home/tom/github/if-uri/urirun-connector-uuid/cli.js" "$@"
